@@ -2365,6 +2365,19 @@
                 max-width: 100%;
             }
 
+            .pricing-card-price {
+                flex-wrap: wrap;
+            }
+
+            .pricing-card-price .amount,
+            .pricing-card-price .period {
+                white-space: nowrap;
+            }
+
+            .pricing-card-price .amount {
+                font-size: clamp(30px, 9vw, 42px);
+            }
+
             .email-mockup-wrapper {
                 max-width: 100%;
             }
